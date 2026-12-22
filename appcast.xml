@@ -3,12 +3,12 @@
   <channel>
     <title>TalkClient</title>
     <item>
-      <title>TalkClient 40</title>
-      <pubDate>Tue, 22 Dec 2026 20:17:47 +0000</pubDate>
-      <sparkle:version>40</sparkle:version>
-      <sparkle:shortVersionString>40</sparkle:shortVersionString>
+      <title>TalkClient 42</title>
+      <pubDate>Tue, 22 Dec 2026 21:53:01 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>42</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/mpreusse/talkclient/releases/download/40/TalkClient.dmg" type="application/octet-stream" sparkle:edSignature="AJlnyKqOeE0sgNy+FBN2pbBYW3+9CdmS3Xx2NBOlgVUwUXcMmwWQV83VeXA8kH25XBp63FSmfegpmLiX1Ow2DA==" length="3228252" />
+      <enclosure url="https://github.com/mpreusse/talkclient/releases/download/42/TalkClient.dmg" type="application/octet-stream" sparkle:edSignature="Q+yChwG7MwdqNWnfhwJmo18k6UV34YtIC8RhUQpkf1x/v1R276rJ8PsdWhOLzRQKdg4T3Xxjl+IjHn8qDR7dAg==" length="3235582" />
     </item>
   </channel>
 </rss>
